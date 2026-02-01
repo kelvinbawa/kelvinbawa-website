@@ -4,38 +4,29 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 document.addEventListener("DOMContentLoaded", () => {
   let isMobile = window.innerWidth <= 900;
+  console.log({ isMobile });
 
-  const scrollSettings = isMobile
-    ? {
-        duration: 1,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        direction: "vertical",
-        gestureDirection: "vertical",
-        smooth: true,
-        smoothTouch: true,
-        touchMultiplier: 1.5,
-        infinite: false,
-        lerp: 0.05,
-        wheelMultiplier: 1,
-        orientation: "vertical",
-        smoothWheel: true,
-        syncTouch: true,
-      }
-    : {
-        duration: 1.2,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        direction: "vertical",
-        gestureDirection: "vertical",
-        smooth: true,
-        smoothTouch: false,
-        touchMultiplier: 2,
-        infinite: false,
-        lerp: 0.1,
-        wheelMultiplier: 1,
-        orientation: "vertical",
-        smoothWheel: true,
-        syncTouch: true,
-      };
+  // Exit early if mobile - disable Lenis completely
+  if (isMobile) {
+    console.log("Lenis disabled for mobile devices");
+    return;
+  }
+
+  const scrollSettings = {
+    duration: 1.2,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    direction: "vertical",
+    gestureDirection: "vertical",
+    smooth: true,
+    smoothTouch: false,
+    touchMultiplier: 2,
+    infinite: false,
+    lerp: 0.1,
+    wheelMultiplier: 1,
+    orientation: "vertical",
+    smoothWheel: true,
+    syncTouch: true,
+  };
 
   let lenis = new Lenis(scrollSettings);
 
@@ -51,43 +42,42 @@ document.addEventListener("DOMContentLoaded", () => {
     const wasMobile = isMobile;
     isMobile = window.innerWidth <= 900;
 
-    if (wasMobile !== isMobile) {
+    // If switching to mobile, destroy Lenis and don't recreate
+    if (!wasMobile && isMobile) {
       lenis.destroy();
+      gsap.ticker.remove((time) => {
+        lenis.raf(time * 1000);
+      });
+      console.log("Lenis disabled - switched to mobile");
+      return;
+    }
 
-      const newScrollSettings = isMobile
-        ? {
-            duration: 1,
-            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-            direction: "vertical",
-            gestureDirection: "vertical",
-            smooth: true,
-            smoothTouch: true,
-            touchMultiplier: 1.5,
-            infinite: false,
-            lerp: 0.05,
-            wheelMultiplier: 1,
-            orientation: "vertical",
-            smoothWheel: true,
-            syncTouch: true,
-          }
-        : {
-            duration: 1.2,
-            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-            direction: "vertical",
-            gestureDirection: "vertical",
-            smooth: true,
-            smoothTouch: false,
-            touchMultiplier: 2,
-            infinite: false,
-            lerp: 0.1,
-            wheelMultiplier: 1,
-            orientation: "vertical",
-            smoothWheel: true,
-            syncTouch: true,
-          };
+    // If switching from mobile to desktop, initialize Lenis
+    if (wasMobile && !isMobile) {
+      const newScrollSettings = {
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        direction: "vertical",
+        gestureDirection: "vertical",
+        smooth: true,
+        smoothTouch: false,
+        touchMultiplier: 2,
+        infinite: false,
+        lerp: 0.1,
+        wheelMultiplier: 1,
+        orientation: "vertical",
+        smoothWheel: true,
+        syncTouch: true,
+      };
 
       lenis = new Lenis(newScrollSettings);
       lenis.on("scroll", ScrollTrigger.update);
+
+      gsap.ticker.add((time) => {
+        lenis.raf(time * 1000);
+      });
+
+      console.log("Lenis enabled - switched to desktop");
     }
   };
 

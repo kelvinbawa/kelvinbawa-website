@@ -5,8 +5,14 @@ nav {
   left: 0;
   width: 100vw;
   padding: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
   justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   overflow-x: hidden;
   z-index: 100;
@@ -19,6 +25,9 @@ nav .logo {
 
 nav .logo a {
   color: var(--bg);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
   user-select: none;
 }
 
@@ -34,21 +43,34 @@ nav .menu-toggle-btn.menu-open {
 }
 
 nav .menu-toggle-btn p {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
   user-select: none;
 }
 
 nav .logo,
 nav .menu-toggle-btn {
+  -webkit-border-radius: 0.4em;
+  -moz-border-radius: 0.4em;
   border-radius: 0.4em;
   cursor: pointer;
 }
 
 nav .menu-toggle-btn-wrapper {
   position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   height: 0.875rem;
+  -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
   clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
 }
 
@@ -70,24 +92,42 @@ nav .menu-toggle-btn-wrapper {
   position: absolute;
   top: 47.5%;
   left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   gap: 1em;
 }
 
 .nav-overlay .nav-items .nav-item {
   position: relative;
+  -webkit-transform: translateY(100%);
+  -moz-transform: translateY(100%);
+  -ms-transform: translateY(100%);
   transform: translateY(100%);
   will-change: transform;
   opacity: 0;
+  -webkit-border-radius: 0.5em;
+  -moz-border-radius: 0.5em;
   border-radius: 0.5em;
   background-color: var(--bg);
 }
 
 .nav-overlay .nav-items .nav-item p {
   font-size: 2rem;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
   user-select: none;
 }
 
@@ -110,29 +150,50 @@ nav .menu-toggle-btn-wrapper {
   bottom: 0;
   width: 100%;
   padding: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
   justify-content: space-between;
+  -webkit-box-align: end;
+  -ms-flex-align: end;
   align-items: flex-end;
   text-align: center;
   gap: 1.5em;
 }
 
 .nav-overlay .nav-footer .nav-footer-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
   gap: 0.5em;
 }
 
 .nav-overlay .nav-footer .nav-footer-item p {
   font-size: 0.75rem;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
   user-select: none;
 }
 
 .nav-overlay .nav-footer .nav-footer-item .nav-footer-item-header {
   position: relative;
+  -webkit-transform: translateY(100%);
+  -moz-transform: translateY(100%);
+  -ms-transform: translateY(100%);
   transform: translateY(100%);
   opacity: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
   justify-content: center;
   gap: 0.75em;
 }
@@ -147,9 +208,16 @@ nav .menu-toggle-btn-wrapper {
 
 .nav-overlay .nav-footer .nav-footer-item .nav-footer-item-copy {
   position: relative;
+  -webkit-transform: translateY(100%);
+  -moz-transform: translateY(100%);
+  -ms-transform: translateY(100%);
   transform: translateY(100%);
   opacity: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
   justify-content: center;
   gap: 0.75em;
 }
@@ -172,8 +240,15 @@ nav .menu-toggle-btn-wrapper {
   }
 
   .nav-overlay .nav-footer {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
     flex-direction: column;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
     justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
     align-items: center;
   }
 

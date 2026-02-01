@@ -11,6 +11,8 @@
 * {
   margin: 0;
   padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
   box-sizing: border-box;
 }
 
@@ -22,6 +24,7 @@ body {
 img {
   width: 100%;
   height: 100%;
+  -o-object-fit: cover;
   object-fit: cover;
 }
 
@@ -73,8 +76,14 @@ p.mn {
   width: 100vw;
   height: 100svh;
   padding: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
   justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
 }
 
@@ -83,7 +92,23 @@ p.mn {
   width: 60%;
   height: 300px;
   border: 0.75em solid #000;
+  -webkit-border-radius: 20em;
+  -moz-border-radius: 20em;
   border-radius: 20em;
+  background: -webkit-linear-gradient(
+    45deg,
+    var(--accent1),
+    var(--accent2),
+    var(--accent3),
+    var(--accent4)
+  );
+  background: -moz-linear-gradient(
+    45deg,
+    var(--accent1),
+    var(--accent2),
+    var(--accent3),
+    var(--accent4)
+  );
   background: linear-gradient(
     45deg,
     var(--accent1),
@@ -91,14 +116,34 @@ p.mn {
     var(--accent3),
     var(--accent4)
   );
+  -webkit-background-size: 400% 400%;
+  -moz-background-size: 400% 400%;
   background-size: 400% 400%;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
   justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   gap: 8px;
+  -webkit-transition: -webkit-transform 0.2s ease;
+  transition: -webkit-transform 0.2s ease;
+  -moz-transition: -moz-transform 0.2s ease;
   transition: transform 0.2s ease;
+  transition: transform 0.2s ease, -webkit-transform 0.2s ease,
+    -moz-transform 0.2s ease;
+  -webkit-animation: gradientMove 10s ease-in-out infinite;
+  -moz-animation: gradientMove 10s ease-in-out infinite;
   animation: gradientMove 10s ease-in-out infinite;
+  -webkit-box-shadow: 10px 10px 0px 5px #000000;
+  -moz-box-shadow: 10px 10px 0px 5px #000000;
   box-shadow: 10px 10px 0px 5px #000000;
   overflow: hidden;
   cursor: pointer;
@@ -108,6 +153,9 @@ p.mn {
   position: absolute;
   top: 50%;
   left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
   width: 100%;
   height: 100%;
@@ -121,6 +169,20 @@ p.mn {
   left: 0;
   width: 200%;
   height: 100%;
+  background: -webkit-repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.125) 0px,
+    rgba(0, 0, 0, 0.125) 15px,
+    transparent 15px,
+    transparent 30px
+  );
+  background: -moz-repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.125) 0px,
+    rgba(0, 0, 0, 0.125) 15px,
+    transparent 15px,
+    transparent 30px
+  );
   background: repeating-linear-gradient(
     45deg,
     rgba(0, 0, 0, 0.125) 0px,
@@ -128,6 +190,8 @@ p.mn {
     transparent 15px,
     transparent 30px
   );
+  -webkit-animation: stripeMove 30s linear infinite;
+  -moz-animation: stripeMove 30s linear infinite;
   animation: stripeMove 30s linear infinite;
 }
 
@@ -145,6 +209,30 @@ p.mn {
   font-size: 7rem;
 }
 
+@-webkit-keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@-moz-keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
 @keyframes gradientMove {
   0% {
     background-position: 0% 50%;
@@ -157,11 +245,39 @@ p.mn {
   }
 }
 
-@keyframes stripeMove {
+@-webkit-keyframes stripeMove {
   0% {
+    -webkit-transform: translateX(-50%);
     transform: translateX(-50%);
   }
   100% {
+    -webkit-transform: translateX(0%);
+    transform: translateX(0%);
+  }
+}
+
+@-moz-keyframes stripeMove {
+  0% {
+    -moz-transform: translateX(-50%);
+    transform: translateX(-50%);
+  }
+  100% {
+    -moz-transform: translateX(0%);
+    transform: translateX(0%);
+  }
+}
+
+@keyframes stripeMove {
+  0% {
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+  }
+  100% {
+    -webkit-transform: translateX(0%);
+    -moz-transform: translateX(0%);
+    -ms-transform: translateX(0%);
     transform: translateX(0%);
   }
 }
@@ -180,6 +296,8 @@ p.mn {
     width: 95%;
     height: 250px;
     gap: 1em;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
     border-radius: 2em;
   }
 

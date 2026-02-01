@@ -1,11 +1,122 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" itemscope itemtype="https://schema.org/Person">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Otis Valen | CG MWT — Codegrid</title>
+    <title>
+      Kelvin Bawa - Software Engineer & Tech Entrepreneur | Personal Website
+    </title>
     <link rel="icon" href="/images/global/site-icon.png" />
 
+    <meta
+      name="description"
+      content="Kelvin Bawa is a senior software engineer and tech entrepreneur with 10+ years of experience in full-stack development, AI, and startup leadership. Based in London, UK."
+    />
+    <meta
+      name="keywords"
+      content="Kelvin Bawa, software engineer, tech entrepreneur, full-stack developer, AI, machine learning, startup, London"
+    />
+    <meta name="author" content="Kelvin Bawa" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.kelvinbawa.com" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://www.kelvinbawa.com" />
+    <meta
+      property="og:title"
+      content="Kelvin Bawa - Software Engineer & Tech Entrepreneur"
+    />
+    <meta
+      property="og:description"
+      content="Senior software engineer and tech entrepreneur with 10+ years of experience in full-stack development, AI, and startup leadership."
+    />
+    <meta
+      property="og:image"
+      content="https://www.kelvinbawa.com/images/services-header/bawa.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="profile:first_name" content="Kelvin" />
+    <meta property="profile:last_name" content="Bawa" />
+    <meta property="profile:username" content="kelvinbawa" />
+
+    <!-- Structured Data - Person Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Kelvin Bawa",
+        "alternateName": "Kelvin Mwaza Bawa",
+        "description": "Senior software engineer and tech entrepreneur specializing in full-stack development, artificial intelligence, and startup leadership.",
+        "url": "https://www.kelvinbawa.com",
+        "image": "https://www.kelvinbawa.com/images/services-header/bawa.png",
+        "sameAs": [
+          "https://www.linkedin.com/in/kelvinbawa",
+          "https://twitter.com/kelvinbawa",
+          "https://github.com/kelvinbawa",
+          "https://www.instagram.com/kelvinbawa",
+          "https://medium.com/@kelvinbawa"
+        ],
+        "jobTitle": "Senior Software Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "HUGE Solutions Inc."
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressRegion": "London",
+          "addressCountry": "UK"
+        },
+        "birthPlace": {
+          "@type": "Place",
+          "name": "Abuja, NG"
+        },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Middlesex University"
+        },
+        "knowsAbout": [
+          "Software Engineering",
+          "Full-Stack Development",
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Entrepreneurship",
+          "Startup Leadership",
+          "JavaScript",
+          "Python",
+          "React",
+          "Node.js"
+        ],
+        "email": "bonjour@kelvinbawa.com",
+        "telephone": "+1-555-123-4567",
+        "birthDate": "1989-10-09",
+        "gender": "Male",
+        "nationality": "Nigerian/Brithish"
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Kelvin Bawa - Personal Website",
+        "url": "https://www.johnsmith.com",
+        "author": {
+          "@type": "Person",
+          "name": "Kelvin Bawa"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.kelvinbawa.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
     <link rel="stylesheet" href="/css/transition.css" />
     <link rel="stylesheet" href="/css/fonts.css" />
     <link rel="stylesheet" href="/css/globals.css" />
@@ -27,12 +138,12 @@
       <div class="transition-overlay overlay-5"></div>
     </div>
 
-    <div class="page home-page">
+    <div class="page about-page">
       <!-- nav -->
       <nav>
         <div class="logo">
           <div class="logo-container">
-            <p class="mn"><a href="/">Otis ✦ Valen</a></p>
+            <p class="mn"><a itemprop="name" href="/">Kelvin ✦ Bawa</a></p>
           </div>
         </div>
         <div class="menu-toggle-btn">
@@ -42,18 +153,17 @@
           </div>
         </div>
       </nav>
-
       <div class="nav-overlay">
         <div class="nav-items">
           <div class="nav-item active">
-            <p><a href="/">Index</a></p>
+            <p><a href="/">Home</a></p>
           </div>
-          <div class="nav-item">
+          <!-- <div class="nav-item">
             <p><a href="/work">The Good Stuff</a></p>
           </div>
-          <div class="nav-item">
+          <div class="nav-item active">
             <p><a href="/about">Meet Otis</a></p>
-          </div>
+          </div> -->
           <div class="nav-item">
             <p><a href="/contact">Slide In</a></p>
           </div>
@@ -70,7 +180,7 @@
           </div>
           <div class="nav-footer-item">
             <div class="nav-footer-item-copy">
-              <p class="mn">MWT — May 2025 // Codegrid</p>
+              <p class="mn">MWT — May 2025</p>
             </div>
           </div>
           <div class="nav-footer-item">
@@ -79,8 +189,11 @@
             </div>
             <div class="nav-footer-item-copy">
               <p class="mn">
-                <a href="mailto:hello@otisvalen.com" target="_blank"
-                  >hello@otisvalen.com</a
+                <a
+                  href="mailto:bonjour@kelvinbawa.com"
+                  itemprop="email"
+                  target="_blank"
+                  >bonjour@kelvinbawa.com</a
                 >
               </p>
             </div>
@@ -88,164 +201,114 @@
         </div>
       </div>
 
-      <!-- home - hero -->
-      <section class="hero">
-        <div class="hero-header-wrapper">
-          <div class="hero-header hero-header-1">
-            <h1>Otis</h1>
+      <!-- about - about hero -->
+      <section class="about-hero">
+        <div class="about-hero-header">
+          <h1>This is</h1>
+          <h1>Kev Bawa</h1>
+        </div>
+        <div class="about-hero-bio">
+          <p class="ss" itemprop="description">
+            I’m a digital designer who thrives on color chaos, joyful details,
+            and ideas that make you tilt your head and grin. My work blends
+            playful thinking with clean execution — whether it’s a brand, a
+            website, or a weird little concept that shouldn’t work (but totally
+            does). If it moves, clicks, scrolls, or shimmers — I’m into it.
+          </p>
+          <p class="mn">Inside my head / slightly filtered</p>
+        </div>
+        <div class="about-hero-portrait">
+          <img
+            src="/images/services-header/bawa.png"
+            alt="Kelvin Bawa portrait"
+          />
+        </div>
+      </section>
+
+      <!-- about - about copy -->
+      <section class="about-copy">
+        <div class="about-copy-content">
+          <h3>
+            I design things that click — literally and emotionally. From
+            <span>bold</span>
+            brands to <span>pixel-perfect</span> websites, my work lives in the
+            digital space where color, energy, and <span>clever</span> details
+            come out to play. I'm not here to decorate; I'm here to
+            <span>connect</span>.
+          </h3>
+          <h3>
+            Every project I take on is a <span>sandbox</span> — where ideas get
+            messy, buttons have <span>feelings</span>, and layouts get
+            <span>personality</span>. I like clean design with a
+            <span>wild</span> side, smart systems that don’t take themselves too
+            <span>seriously</span>, and interfaces that move like they mean it.
+          </h3>
+          <h3>
+            Kelvin Bawa isn’t just a name — it’s a creative habit. I’ve spent
+            the last few years building visual identities,
+            <span>interactive</span> sites, and <span>playful</span> experiences
+            for clients who love good design but aren’t afraid to have fun with
+            it. If that sounds like you, let’s make <span>cool</span> stuff.
+          </h3>
+        </div>
+        <div class="tag" id="tag-1"><p>Interactive</p></div>
+        <div class="tag" id="tag-2"><p>Joyful</p></div>
+        <div class="tag" id="tag-3"><p>Precise</p></div>
+        <div class="tag" id="tag-4"><p>Curious</p></div>
+        <div class="tag" id="tag-5"><p>Personality</p></div>
+      </section>
+
+      <!-- about - skills -->
+      <section class="skills">
+        <div class="skills-copy">
+          <p class="mn">01........................Illustration</p>
+          <p class="mn">02......................VisualIdentity</p>
+          <p class="mn">03..........................Typography</p>
+          <p class="mn">04......................CreativeCoding</p>
+          <p class="mn">05............................Branding</p>
+          <p class="mn">06.........................Filmography</p>
+          <p class="mn">07......................MotionGraphics</p>
+        </div>
+      </section>
+
+      <!-- about stats -->
+      <section class="stats">
+        <div class="stats-row">
+          <div class="stats-col stats-header">
+            <h1>I don’t love numbers, but they love me</h1>
+            <p>Some slightly unhinged stats from the Bawa's-verse</p>
           </div>
-          <div class="hero-header hero-header-2">
-            <h1>Valen</h1>
+          <div class="stats-col stats-item-1">
+            <h1>32</h1>
+            <p>
+              Design projects that made me shout “this is the one” (every time)
+            </p>
           </div>
         </div>
-        <div class="hero-footer">
-          <div class="hero-footer-symbols">
-            <img src="/images/global/symbols.png" alt="" />
+        <div class="stats-row">
+          <div class="stats-col stats-item-2">
+            <h1>100%</h1>
+            <p>Remote, independent, and allergic to open-plan offices</p>
           </div>
-          <div class="hero-footer-scroll-down">
-            <p class="mn">Pixels by Otis / 2025</p>
-          </div>
-          <div class="hero-footer-tags">
-            <p class="mn">Portfolio Mode: ON</p>
+          <div class="stats-col stats-item-3">
+            <h1>30+</h1>
+            <p>Clients who said “wow” — or at least made the face</p>
           </div>
         </div>
       </section>
 
-      <!-- home - hero img holder -->
-      <section class="hero-img-holder">
-        <div class="hero-img">
-          <img src="/images/hero/img1.jpg" alt="" />
-        </div>
-      </section>
-
-      <!-- home - featured work -->
-      <section class="featured-work">
-        <div class="featured-images"></div>
-        <div class="featured-titles">
-          <div class="featured-title-wrapper">
-            <h1 class="featured-title">Work Playground</h1>
-          </div>
-          <div class="featured-title-wrapper">
-            <div class="featured-title-img">
-              <img src="/images/work-items/work-item-1.jpg" alt="" />
-            </div>
-            <h1 class="featured-title">Cosmic Deli</h1>
-          </div>
-          <div class="featured-title-wrapper">
-            <div class="featured-title-img">
-              <img src="/images/work-items/work-item-2.jpg" alt="" />
-            </div>
-            <h1 class="featured-title">Skull Pop 7</h1>
-          </div>
-          <div class="featured-title-wrapper">
-            <div class="featured-title-img">
-              <img src="/images/work-items/work-item-3.jpg" alt="" />
-            </div>
-            <h1 class="featured-title">Red Dot Mission</h1>
-          </div>
-          <div class="featured-title-wrapper">
-            <div class="featured-title-img">
-              <img src="/images/work-items/work-item-4.jpg" alt="" />
-            </div>
-            <h1 class="featured-title">Sweetbones</h1>
-          </div>
-        </div>
-        <div class="featured-work-indicator"></div>
-        <div class="featured-work-footer">
-          <p class="mn">Visual Vault [ 10 ]</p>
-          <p class="mn">///////////////////</p>
-          <p class="mn"><a href="/work">Browse Full Bizarre</a></p>
-        </div>
-      </section>
-
-      <!-- home - services header -->
-      <section class="services-header">
-        <div class="services-header-content">
-          <div class="services-profile-icon">
-            <img
-              src="/images/services-header/portrait.jpeg"
-              alt="Otis Valen Portrait"
-            />
-          </div>
-          <p>Your ideas. My toolbox.</p>
-          <div class="services-header-title">
-            <h1>Pixel wizardry</h1>
-            <h1>served fresh</h1>
-          </div>
-          <div class="services-header-arrow-icon">
-            <h1>&#8595;</h1>
-          </div>
-        </div>
-      </section>
-
-      <!-- home - services -->
-      <section class="services">
-        <div class="service-card" id="service-card-1">
-          <div class="service-card-inner">
-            <div class="service-card-content">
-              <h1>Visual DNA</h1>
-            </div>
-            <div class="service-card-img">
-              <img
-                src="/images/services/service-1.jpg"
-                alt="Experience Design"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="service-card" id="service-card-2">
-          <div class="service-card-inner">
-            <div class="service-card-content">
-              <h1>Brand Alchemy</h1>
-            </div>
-            <div class="service-card-img">
-              <img
-                src="/images/services/service-2.jpg"
-                alt="Experience Design"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="service-card" id="service-card-3">
-          <div class="service-card-inner">
-            <div class="service-card-content">
-              <h1>Feel First Design</h1>
-            </div>
-            <div class="service-card-img">
-              <img
-                src="/images/services/service-3.jpg"
-                alt="Experience Design"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="service-card" id="service-card-4">
-          <div class="service-card-inner">
-            <div class="service-card-content">
-              <h1>Human Clicks</h1>
-            </div>
-            <div class="service-card-img">
-              <img
-                src="/images/services/service-4.jpg"
-                alt="Experience Design"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- home - contact cta -->
+      <!-- about - contact cta -->
       <section class="contact-cta">
         <div class="contact-button">
-          <a href="/contact"></a>
+          <a href="#"></a>
           <div class="contact-text-small">
-            <p>Collabs, or cosmic brainstorms welcome</p>
+            <p>Wanna get in touch?</p>
           </div>
           <div class="contact-text-large"><h1>Hit Me Up</h1></div>
         </div>
       </section>
 
-      <!-- home - footer -->
+      <!-- about - footer -->
       <footer>
         <div class="footer-container">
           <div class="footer-symbols footer-symbols-1">
@@ -257,14 +320,14 @@
             <img src="/images/global/s6.png" alt="" />
           </div>
           <div class="footer-header">
-            <h1>Otis Valen</h1>
+            <h1>Kelvin Bawa</h1>
           </div>
           <div class="footer-row">
             <div class="footer-col">
               <p>Quick Jumps</p>
-              <p><a href="/work">Portfolio</a></p>
-              <p><a href="/about">About</a></p>
-              <p><a href="/contact">Contact</a></p>
+              <p><a href="#">Portfolio</a></p>
+              <p><a href="#">About</a></p>
+              <p><a href="#">Contact</a></p>
             </div>
             <div class="footer-col">
               <p>Side Streets</p>
@@ -275,19 +338,13 @@
             <div class="footer-col">
               <p>Social Signals</p>
               <p>
-                <a href="https://www.youtube.com/@codegrid" target="_blank"
-                  >YouTube</a
-                >
+                <a href="#" target="_blank">YouTube</a>
               </p>
               <p>
-                <a
-                  href="https://codegrid.gumroad.com/l/codegridpro"
-                  target="_blank"
-                  >Membership</a
-                >
+                <a href="#" target="_blank">Membership</a>
               </p>
               <p>
-                <a href="https://www.instagram.com/codegridweb/" target="_blank"
+                <a href="https://www.instagram.com/kelvinbawa/" target="_blank"
                   >Instagram</a
                 >
               </p>
@@ -303,9 +360,7 @@
             <p class="mn">//</p>
             <p class="mn">
               Built by
-              <a href="https://www.youtube.com/@codegrid" target="_blank"
-                >Codegrid</a
-              >
+              <a href="#" target="_blank">HUGE™</a>
             </p>
           </div>
           <div class="explosion-container"></div>
@@ -315,11 +370,15 @@
     <script type="module" src="/js/transition.js"></script>
     <script type="module" src="/js/lenis-scroll.js"></script>
     <script type="module" src="/js/menu.js"></script>
-    <script type="module" src="/js/hero.js"></script>
-    <script type="module" src="/js/featured-work.js"></script>
-    <script type="module" src="/js/services.js"></script>
-    <script type="module" src="/js/work.js"></script>
-    <script type="module" src="/js/project.js"></script>
+    <script
+      src="https://cdn.visitors.now/v.js"
+      data-token="7937bdaf-5741-4602-8d31-8d6bd49a8a91"
+    ></script>
+    <!-- <script type="module" src="/js/hero.js"></script> -->
+    <!-- <script type="module" src="/js/featured-work.js"></script> -->
+    <!-- <script type="module" src="/js/services.js"></script> -->
+    <!-- <script type="module" src="/js/work.js"></script> -->
+    <!-- <script type="module" src="/js/project.js"></script> -->
     <script type="module" src="/js/about.js"></script>
     <script type="module" src="/js/contact.js"></script>
     <script type="module" src="/js/footer.js"></script>

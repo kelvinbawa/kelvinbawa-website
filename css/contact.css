@@ -4,8 +4,14 @@
   width: 100vw;
   height: 100svh;
   padding: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
   justify-content: space-between;
+  -webkit-box-align: end;
+  -ms-flex-align: end;
   align-items: flex-end;
   background-color: var(--bg);
   overflow: hidden;
@@ -17,14 +23,24 @@
   height: 150px;
   object-fit: cover;
   border-radius: 1em;
+  -webkit-transform-origin: center;
+  -moz-transform-origin: center;
+  -ms-transform-origin: center;
   transform-origin: center;
   pointer-events: none;
   will-change: transform;
 }
 
 .contact-card {
+  -webkit-border-radius: 1em;
+  -moz-border-radius: 1em;
   border-radius: 1em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
   gap: 0.5em;
 }
@@ -42,6 +58,8 @@
 
 .contact p.contact-card-header {
   padding: 0.25em 0.5em;
+  -webkit-border-radius: 0.25em;
+  -moz-border-radius: 0.25em;
   border-radius: 0.25em;
   width: max-content;
   background-color: var(--fg);
@@ -51,6 +69,9 @@
 .contact .contact-symbol {
   position: absolute;
   left: 50%;
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   height: 1rem;
 }

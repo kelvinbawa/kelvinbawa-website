@@ -5,9 +5,18 @@ footer {
   height: 85svh;
   color: var(--bg);
   padding: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
   justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   overflow: hidden;
 }
@@ -18,9 +27,18 @@ footer .footer-container {
   height: 100%;
   background-color: var(--fg);
   padding: 2em;
+  -webkit-border-radius: 2em;
+  -moz-border-radius: 2em;
   border-radius: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
   justify-content: space-between;
   overflow: hidden;
 }
@@ -31,15 +49,26 @@ footer .footer-header {
 }
 
 footer .footer-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
   gap: 2em;
   margin-bottom: 8em;
 }
 
 footer .footer-col {
+  -webkit-box-flex: 1;
+  -ms-flex: 1;
   flex: 1;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
   flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   gap: 1em;
 }
@@ -56,7 +85,11 @@ footer .footer-col p:not(:first-child) {
 footer .copyright-info {
   position: relative;
   width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
   justify-content: center;
   gap: 2em;
 }
@@ -66,7 +99,11 @@ footer .footer-symbols {
   left: 0;
   width: 100%;
   padding: 2em;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
   justify-content: space-between;
 }
 
@@ -98,9 +135,15 @@ footer .explosion-particle-img {
   bottom: -200px;
   left: 50%;
   width: 150px;
+  -webkit-border-radius: 1rem;
+  -moz-border-radius: 1rem;
   border-radius: 1rem;
   height: auto;
+  -o-object-fit: cover;
   object-fit: cover;
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   will-change: transform;
 }
